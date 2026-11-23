@@ -9515,5 +9515,76 @@
         "customAbbName": "Scopus"
       }
     ]
+  },
+  {
+    "id": "p_1795420385624_9japsl",
+    "title": "Exercise prescription, affordability, and proximity increase stated exercise willingness in China: A nationwide randomized factorial vignette experiment",
+    "authors": "Hu, H., Yu, Z., & Yang, F",
+    "journal": "BMC Sports Science, Medicine and Rehabilitation",
+    "articleType": "Article",
+    "impactFactor": "3.4",
+    "year": "2026",
+    "month": "11",
+    "day": "20",
+    "volume": "",
+    "pages": "",
+    "doi": "10.1186/s13102-026-02268-6",
+    "citations": "0",
+    "url": "",
+    "abstract": "",
+    "notes": "",
+    "coverFile": "p_1795420385624_9japsl.webp",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "swufe",
+        "value": "B"
+      },
+      {
+        "key": "sciif",
+        "value": "3.4"
+      },
+      {
+        "key": "sci",
+        "value": "Q1"
+      },
+      {
+        "key": "sciBase",
+        "value": "医学4区"
+      },
+      {
+        "key": "sciUp",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciif5",
+        "value": "3.5"
+      },
+      {
+        "key": "jci",
+        "value": "1.33"
+      },
+      {
+        "key": "esi",
+        "value": "临床医学"
+      },
+      {
+        "key": "xr",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "康复医学2区/运动科学3区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "康复医学3区; 运动科学3区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
   }
 ]
