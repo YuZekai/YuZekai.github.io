@@ -9598,5 +9598,179 @@
         "customAbbName": "Scopus"
       }
     ]
+  },
+  {
+    "id": "p_1796580048633_qxvhua",
+    "title": "Muscle strength reserve and transitions between memory and depressive symptom states in five ageing cohorts",
+    "authors": "Hu, H., Peng, J., Yu, Z., & Yang, F",
+    "journal": "Experimental Gerontology",
+    "articleType": "Article",
+    "impactFactor": "5.1",
+    "year": "2026",
+    "month": "12",
+    "day": "4",
+    "volume": "",
+    "pages": "Article 113410",
+    "doi": "10.1016/j.exger.2026.113410",
+    "citations": "0",
+    "url": "",
+    "abstract": "",
+    "notes": "",
+    "coverFile": "p_1796580048633_qxvhua.jpg",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "swjtu",
+        "value": "A+"
+      },
+      {
+        "key": "xju",
+        "value": "三区"
+      },
+      {
+        "key": "cug",
+        "value": "医学T3"
+      },
+      {
+        "key": "sciif",
+        "value": "5.1"
+      },
+      {
+        "key": "sci",
+        "value": "Q1"
+      },
+      {
+        "key": "sciBase",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciUp",
+        "value": "医学3区"
+      },
+      {
+        "key": "scu",
+        "value": "医学D"
+      },
+      {
+        "key": "sciif5",
+        "value": "4.8"
+      },
+      {
+        "key": "jci",
+        "value": "0.94"
+      },
+      {
+        "key": "esi",
+        "value": "临床医学"
+      },
+      {
+        "key": "xr",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "老年医学4区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "老年医学3区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
+  },
+  {
+    "id": "p_1796580109000_yglaop",
+    "title": "Stroke patient education from ChatGPT, Gemini, and DeepSeek: A cross-sectional snapshot of public web interfaces",
+    "authors": "Hu, H., Yu, Z., & Yang, F",
+    "journal": "Patient Education and Counseling",
+    "articleType": "Article",
+    "impactFactor": "3.1",
+    "year": "2026",
+    "month": "12",
+    "day": "5",
+    "volume": "",
+    "pages": "Article 110451",
+    "doi": "10.1016/j.pec.2026.110451",
+    "citations": "0",
+    "url": "",
+    "abstract": "",
+    "notes": "",
+    "coverFile": "p_1796580109000_yglaop.jpg",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "swjtu",
+        "value": "A"
+      },
+      {
+        "key": "xju",
+        "value": "二区"
+      },
+      {
+        "key": "cug",
+        "value": "社会科学交叉学科T1"
+      },
+      {
+        "key": "sciif",
+        "value": "3.1"
+      },
+      {
+        "key": "sci",
+        "value": "Q2"
+      },
+      {
+        "key": "ssci",
+        "value": "Q1"
+      },
+      {
+        "key": "sciBase",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciUp",
+        "value": "医学3区"
+      },
+      {
+        "key": "scu",
+        "value": "医学C"
+      },
+      {
+        "key": "sciif5",
+        "value": "4.0"
+      },
+      {
+        "key": "jci",
+        "value": "1.06"
+      },
+      {
+        "key": "esi",
+        "value": "一般社会科学"
+      },
+      {
+        "key": "cpu",
+        "value": "医学学科重要"
+      },
+      {
+        "key": "xr",
+        "value": "医学2区"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "公共卫生、环境卫生与职业卫生2区/社会科学：跨领域3区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "公共卫生、环境卫生与职业卫生2区; 社会科学：跨领域2区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
   }
 ]

@@ -4641,5 +4641,73 @@
     "coverFile": "r_1796378454825_5emuyb.webp",
     "coverURL": "",
     "ranks": null
+  },
+  {
+    "id": "r_1796548766193_9zolji",
+    "journal": "European Journal of Medical Research",
+    "impactFactor": "4.8",
+    "count": "1",
+    "notes": "",
+    "coverFile": "r_1796548766193_9zolji.webp",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "xju",
+        "value": "三区"
+      },
+      {
+        "key": "cug",
+        "value": "医学T4"
+      },
+      {
+        "key": "sciif",
+        "value": "4.8"
+      },
+      {
+        "key": "sci",
+        "value": "Q2"
+      },
+      {
+        "key": "sciBase",
+        "value": "医学4区"
+      },
+      {
+        "key": "sciUp",
+        "value": "医学3区"
+      },
+      {
+        "key": "scu",
+        "value": "医学E"
+      },
+      {
+        "key": "sciif5",
+        "value": "4.4"
+      },
+      {
+        "key": "jci",
+        "value": "0.81"
+      },
+      {
+        "key": "esi",
+        "value": "临床医学"
+      },
+      {
+        "key": "xr",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "医学：研究与实验4区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "医学：研究与实验3区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
   }
 ]
