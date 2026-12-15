@@ -9772,5 +9772,100 @@
         "customAbbName": "Scopus"
       }
     ]
+  },
+  {
+    "id": "p_1797290215363_718f20",
+    "title": "Artificial intelligence-assisted data extraction with a large language model",
+    "authors": "Yu, Z., & Cheng, W",
+    "journal": "Annals of Internal Medicine",
+    "articleType": "Letter",
+    "impactFactor": "17.3",
+    "year": "2026",
+    "month": "12",
+    "day": "15",
+    "volume": "179",
+    "pages": "1816",
+    "doi": "10.7326/ANNALS-26-03992",
+    "citations": "0",
+    "url": "",
+    "abstract": "",
+    "notes": "",
+    "coverFile": "p_1797290215363_718f20.webp",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "swjtu",
+        "value": "A++"
+      },
+      {
+        "key": "xju",
+        "value": "一区"
+      },
+      {
+        "key": "cug",
+        "value": "医学T1"
+      },
+      {
+        "key": "sciif",
+        "value": "17.3"
+      },
+      {
+        "key": "sci",
+        "value": "Q1"
+      },
+      {
+        "key": "sciBase",
+        "value": "医学1区"
+      },
+      {
+        "key": "sciUp",
+        "value": "医学1区"
+      },
+      {
+        "key": "scu",
+        "value": "医学A-"
+      },
+      {
+        "key": "sciif5",
+        "value": "17.5"
+      },
+      {
+        "key": "jci",
+        "value": "3.52"
+      },
+      {
+        "key": "esi",
+        "value": "临床医学"
+      },
+      {
+        "key": "cpu",
+        "value": "权威期刊"
+      },
+      {
+        "key": "sciUpTop",
+        "value": "医学TOP"
+      },
+      {
+        "key": "xr",
+        "value": "医学1区"
+      },
+      {
+        "key": "xrTop",
+        "value": "医学TOP"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "医学：内科1区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "医学：内科1区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
   }
 ]
