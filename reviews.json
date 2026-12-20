@@ -3026,7 +3026,7 @@
     "impactFactor": "4.9",
     "count": "5",
     "notes": "",
-    "coverFile": "r_1784295060507_cceuas.webp",
+    "coverFile": "r_1784295060507_cceuas.jpg",
     "coverURL": "",
     "ranks": [
       {
@@ -4702,6 +4702,90 @@
       {
         "key": "xrSmall",
         "value": "医学：研究与实验3区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
+  },
+  {
+    "id": "r_1797790922932_eomqf0",
+    "journal": "Scientific Data",
+    "impactFactor": "7.2",
+    "count": "1",
+    "notes": "",
+    "coverFile": "r_1797790922932_eomqf0.jpg",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "uibe",
+        "value": "C"
+      },
+      {
+        "key": "hhu",
+        "value": "B类"
+      },
+      {
+        "key": "xju",
+        "value": "二区"
+      },
+      {
+        "key": "cug",
+        "value": "综合性期刊T2"
+      },
+      {
+        "key": "sciif",
+        "value": "7.2"
+      },
+      {
+        "key": "sci",
+        "value": "Q1"
+      },
+      {
+        "key": "sciBase",
+        "value": "综合性期刊2区"
+      },
+      {
+        "key": "sciUp",
+        "value": "综合性期刊2区"
+      },
+      {
+        "key": "scu",
+        "value": "综合性期刊C"
+      },
+      {
+        "key": "sciif5",
+        "value": "9.3"
+      },
+      {
+        "key": "jci",
+        "value": "1.62"
+      },
+      {
+        "key": "esi",
+        "value": "多学科"
+      },
+      {
+        "key": "cpu",
+        "value": "综合学科一流"
+      },
+      {
+        "key": "xr",
+        "value": "综合性期刊2区"
+      },
+      {
+        "key": "xrTop",
+        "value": "综合性期刊TOP"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "综合性期刊2区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "综合性期刊2区"
       },
       {
         "key": "custom_1635615726460694528",
