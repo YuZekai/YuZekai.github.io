@@ -10025,5 +10025,64 @@
         "customAbbName": "Scopus"
       }
     ]
+  },
+  {
+    "id": "p_1798277169257_nu5t5c",
+    "title": "Interpreting Safety and Causal Effects After Computer-Based Insulin Infusion Implementation.",
+    "authors": "Yu, Z., Chen, Z., & Zheng, J",
+    "journal": "Journal of Diabetes Science and Technology",
+    "articleType": "Letter",
+    "impactFactor": "4.9",
+    "year": "2026",
+    "month": "12",
+    "day": "22",
+    "volume": "",
+    "pages": "",
+    "doi": "10.1177/19322968261518901",
+    "citations": "0",
+    "url": "",
+    "abstract": "",
+    "notes": "",
+    "coverFile": "p_1798277169257_nu5t5c.png",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "sciif",
+        "value": "4.9"
+      },
+      {
+        "key": "sciUp",
+        "value": "医学3区"
+      },
+      {
+        "key": "sciif5",
+        "value": "4.7"
+      },
+      {
+        "key": "jci",
+        "value": "0.91"
+      },
+      {
+        "key": "xr",
+        "value": "医学3区"
+      },
+      {
+        "key": "esci",
+        "value": "Q1"
+      },
+      {
+        "key": "sciUpSmall",
+        "value": "内分泌学与代谢3区。"
+      },
+      {
+        "key": "xrSmall",
+        "value": "内分泌学与代谢3区"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
   }
 ]
