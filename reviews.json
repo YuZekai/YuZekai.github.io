@@ -4793,5 +4793,37 @@
         "customAbbName": "Scopus"
       }
     ]
+  },
+  {
+    "id": "r_1798662417607_qg4yf4",
+    "journal": "Frontiers in Gastroenterology",
+    "impactFactor": "1.3",
+    "count": "1",
+    "notes": "",
+    "coverFile": "r_1798662417607_qg4yf4.png",
+    "coverURL": "",
+    "ranks": [
+      {
+        "key": "sciif",
+        "value": "1.3"
+      },
+      {
+        "key": "sciif5",
+        "value": "1.3"
+      },
+      {
+        "key": "jci",
+        "value": "0.16"
+      },
+      {
+        "key": "esci",
+        "value": "Q4"
+      },
+      {
+        "key": "custom_1635615726460694528",
+        "value": " ",
+        "customAbbName": "Scopus"
+      }
+    ]
   }
 ]
